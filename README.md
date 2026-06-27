@@ -48,4 +48,7 @@ The resulting executable will be in `bin/Release/net10.0/.../AssetRipperCLI` (or
 
 This project lives alongside the main AssetRipper source at `/opt/github/AssetRipper/AssetRipper`.
 
+## AI 
+
+This project is totally write by AI(grok build) , I even not write a line of code nor readme.
 
